@@ -1,0 +1,13 @@
+langchain
+langchain-community
+langchain-core
+langchain-text-splitters
+langchain-huggingface
+langchain-groq
+sentence-transformers
+faiss-cpu
+pypdf
+python-dotenv
+rank-bm25
+streamlit>=1.37.0
+pymupdf
