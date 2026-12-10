@@ -98,6 +98,7 @@ class RAGPipeline:
         )
 
         self.vectorstore = None
+    
 
         self.documents = []
 
@@ -258,7 +259,7 @@ class RAGPipeline:
 
         processed_hashes = []
 
-        errors = []
+        eerrors = []
 
         skipped = 0
 
