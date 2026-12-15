@@ -27,7 +27,7 @@ st.markdown("""
     margin-bottom: 15px;
 }
 
-.preview-title {
+.preview-title{
     font-size: 20px;
     font-weight: 600;
     margin-bottom: 12px;
