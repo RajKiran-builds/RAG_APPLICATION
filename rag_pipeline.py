@@ -3,7 +3,7 @@ import re
 import uuid
 import hashlib
 import shutil
-import tempfile
+import tempfi
 import atexit
 
 from pathlib import Path
