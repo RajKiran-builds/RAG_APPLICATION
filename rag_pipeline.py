@@ -9,7 +9,7 @@ import atexit
 from pathlib import Path
 from collections import defaultdict
 
-from dotenv import load_dotenv
+from dotenv import load_
 
 from langchain_community.document_loaders import PyPDFLoader
 from langchain_text_splitters import RecursiveCharacterTextSplitter
