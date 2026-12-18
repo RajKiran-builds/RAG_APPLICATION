@@ -4,7 +4,7 @@ import uuid
 import hashlib
 import shutil
 import tempfile
-import atexit
+import ate
 
 from pathlib import Path
 from collections import defaultdict
