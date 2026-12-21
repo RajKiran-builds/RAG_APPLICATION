@@ -7,7 +7,7 @@ import tempfile
 import atexit
 
 from pathlib import Path
-from collections import defaultdict
+from collections import defaultdi
 
 from dotenv import load_dotenv
 
